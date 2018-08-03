@@ -1,0 +1,1 @@
+Open java engine has a variety of 2D rendering capabilities to render primitive shapes such as lines, rectangles and so on but also images, prites etc.
